@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CellPreserve Biosciences Ltd. — Stem Cell Cryopreservation &amp; Cellular Therapy | Kuala Lumpur</title>
+  <meta name="description" content="CellPreserve Biosciences Ltd. is a cGMP-compliant cellular therapy and cryopreservation laboratory in Kuala Lumpur, Malaysia. CD34+ HSPC enumeration, CFU potency assays, HLA typing, and controlled-rate cryostorage services.">
+  <meta name="keywords" content="stem cell cryopreservation, CD34 enumeration, CFU assay, HLA typing, cord blood banking, cellular therapy, cGMP laboratory, Kuala Lumpur, Malaysia, CellPreserve Biosciences">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="CellPreserve Biosciences Ltd.">
+  <link rel="canonical" href="https://www.www.cellpreservebio.live/">
+  <meta property="og:title" content="CellPreserve Biosciences Ltd. — Stem Cell Cryopreservation">
+  <meta property="og:description" content="cGMP-compliant cellular therapy and cryopreservation laboratory in Kuala Lumpur, Malaysia.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.www.cellpreservebio.live/">
+  <meta property="og:locale" content="en_MY">
+  <style>
+    :root {
+      --navy: #003366;
+      --navy-light: #004d99;
+      --gold: #997700;
+      --gold-light: #bb9900;
+      --white: #ffffff;
+      --off-white: #f5f6f8;
+      --gray: #666666;
+      --gray-light: #e0e0e0;
+      --text: #333333;
+      --radius: 4px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Navigation ── */
+    .nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,51,102,0.97);
+      backdrop-filter: blur(8px);
+      z-index: 100;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .nav-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 2rem;
+      height: 60px;
+    }
+
+    .nav-logo {
+      color: var(--white);
+      font-weight: bold;
+      font-size: 1.05rem;
+      letter-spacing: 0.03em;
+      text-decoration: none;
+    }
+
+    .nav-logo span {
+      color: var(--gold-light);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--white);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      margin-top: 60px;
+      background: linear-gradient(135deg, var(--navy) 0%, #001a33 100%);
+      color: var(--white);
+      padding: 5rem 2rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at 30% 50%, rgba(153,119,0,0.15) 0%, transparent 60%),
+                  radial-gradient(ellipse at 70% 50%, rgba(0,77,153,0.3) 0%, transparent 60%);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(153,119,0,0.2);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 0.3rem 1rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      position: relative;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: normal;
+      letter-spacing: 0.02em;
+      position: relative;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero .subtitle {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.75);
+      font-style: italic;
+      position: relative;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-cta {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--white);
+      padding: 0.7rem 2rem;
+      text-decoration: none;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+      position: relative;
+      transition: background 0.2s;
+    }
+
+    .hero-cta:hover {
+      background: var(--gold-light);
+    }
+
+    /* ── Sections ── */
+    section {
+      padding: 4rem 2rem;
+    }
+
+    .section-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      color: var(--navy);
+      font-weight: normal;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-desc {
+      color: var(--gray);
+      max-width: 680px;
+      margin-bottom: 2rem;
+      font-size: 1.05rem;
+    }
+
+    /* ── About ── */
+    #about {
+      background: var(--off-white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 2rem;
+    }
+
+    .about-card {
+      background: var(--white);
+      padding: 1.5rem;
+      border-left: 3px solid var(--navy);
+    }
+
+    .about-card h3 {
+      color: var(--navy);
+      font-weight: normal;
+      font-size: 1.1rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .about-card p {
+      color: var(--gray);
+      font-size: 0.95rem;
+    }
+
+    /* ── Services ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .service-card {
+      background: var(--off-white);
+      padding: 1.5rem;
+      border-top: 3px solid var(--gold);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-weight: normal;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card p {
+      color: var(--gray);
+      font-size: 0.9rem;
+    }
+
+    /* ── Certifications ── */
+    #quality {
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    #quality h2 {
+      color: var(--white);
+    }
+
+    #quality .section-desc {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .cert-card {
+      background: rgba(255,255,255,0.08);
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    .cert-card .cert-icon {
+      font-size: 2.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .cert-card h3 {
+      font-weight: normal;
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .cert-card p {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+    }
+
+    /* ── Team ── */
+    .team-card {
+      background: var(--off-white);
+      padding: 2rem;
+      margin-top: 2rem;
+      display: flex;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+
+    .team-avatar {
+      width: 80px;
+      height: 80px;
+      background: var(--navy);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      flex-shrink: 0;
+    }
+
+    .team-info h3 {
+      color: var(--navy);
+      font-weight: normal;
+      margin-bottom: 0.25rem;
+    }
+
+    .team-info .role {
+      color: var(--gold);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.75rem;
+    }
+
+    .team-info p {
+      color: var(--gray);
+      font-size: 0.95rem;
+    }
+
+    /* ── Contact ── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .contact-info h3 {
+      color: var(--navy);
+      font-weight: normal;
+      margin-bottom: 1rem;
+    }
+
+    .contact-info dl {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.3rem 1.5rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-info dt {
+      color: var(--gold);
+      font-weight: bold;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+    }
+
+    .contact-info dd {
+      color: var(--gray);
+    }
+
+    .contact-info dd a {
+      color: var(--navy-light);
+      text-decoration: none;
+    }
+
+    .contact-info dd a:hover {
+      text-decoration: underline;
+    }
+
+    /* ── Footer ── */
+    .site-footer {
+      background: #001a33;
+      color: rgba(255,255,255,0.5);
+      padding: 2rem;
+      text-align: center;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 0.8rem;
+    }
+
+    .site-footer strong {
+      color: rgba(255,255,255,0.8);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        background: var(--navy);
+        padding: 1rem 2rem;
+        gap: 1rem;
+        border-top: 1px solid rgba(255,255,255,0.1);
+      }
+
+      .nav-toggle {
+        display: block;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .team-card {
+        flex-direction: column;
+      }
+
+      section {
+        padding: 3rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- NAVIGATION -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<nav class="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">CellPreserve<span>Bio</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#quality">Quality</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- HERO -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<header class="hero">
+  <div class="hero-badge">Kuala Lumpur, Malaysia</div>
+  <h1>CellPreserve Biosciences Ltd.</h1>
+  <p class="subtitle">Regenerative Medicine &amp; Cryobiology Specialists</p>
+  <a href="#contact" class="hero-cta">Contact Our Laboratory</a>
+</header>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- ABOUT -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">About Us</div>
+    <h2>A focused cryobiology laboratory serving Southeast Asia</h2>
+    <p class="section-desc">
+      CellPreserve Biosciences Ltd. is a privately held Malaysian biotech company established to provide specialised stem cell processing, cryopreservation, and quality-control services. We serve private cord blood banks, IVF clinics, and research institutions across the ASEAN region.
+    </p>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Our Facility</h3>
+        <p>Our laboratory operates from Suite 14B, Menara Centennial, in the heart of Kuala Lumpur's medical district. The facility houses a Planer Kryo 560-16 controlled-rate freezer, BD FACSCanto flow cytometer, and Bact/ALERT microbial detection system — all maintained under our ISO 13485 quality management system.</p>
+      </div>
+      <div class="about-card">
+        <h3>Our Approach</h3>
+        <p>We do not market directly to patients. Instead, we act as a processing partner for cord blood banks and fertility clinics — receiving specimens, performing QC panels, and returning cryopreserved units with full Certificates of Analysis. This focused model lets us maintain high technical standards without the overhead of consumer-facing operations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- SERVICES -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-label">Laboratory Services</div>
+    <h2>End-to-end specimen processing</h2>
+    <p class="section-desc">
+      All processing follows our Standard Operating Procedures (SOP-CPB-2024 Rev. 3) and applicable AABB guidelines. Each specimen receives a unique accession number for full chain-of-custody traceability.
+    </p>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>Controlled-Rate Thawing (CRT)</h3>
+        <p>Retrieval from vapour-phase LN<sub>2</sub> (−196 °C) with sequential thaw at 1–2 °C/min under cGMP conditions to mitigate osmotic shock and intracellular ice recrystallisation.</p>
+      </div>
+      <div class="service-card">
+        <h3>DMSO Washout &amp; Dilution</h3>
+        <p>Stepwise DMSO dilution using isotonic plasma-protein substitute, followed by centrifugal wash (3×, 300 × g) per SOP-CPB-004.</p>
+      </div>
+      <div class="service-card">
+        <h3>CD34<sup>+</sup> HSPC Enumeration</h3>
+        <p>Flow-cytometric CD34<sup>+</sup>/CD45<sup>+</sup> quantification via ISHAGE single-platform protocol with 7-AAD viability gating.</p>
+      </div>
+      <div class="service-card">
+        <h3>CFU Potency Assay</h3>
+        <p>Methylcellulose-based semisolid culture for CFU-GM, BFU-E, and CFU-GEMM colony-forming units. Day-14 colony enumeration provides functional clonogenic capacity data.</p>
+      </div>
+      <div class="service-card">
+        <h3>Microbiological Surveillance</h3>
+        <p>Aerobic and anaerobic culture (Bact/ALERT), fungal culture (Sabouraud agar), and endotoxin testing (LAL chromogenic, ≤ 5 EU/mL acceptance criterion).</p>
+      </div>
+      <div class="service-card">
+        <h3>HLA High-Resolution Typing</h3>
+        <p>Sequence-specific oligonucleotide probe (SSOP) hybridisation at HLA-A, -B, -C, -DRB1, and -DQB1 loci with allele-level identity verification.</p>
+      </div>
+      <div class="service-card">
+        <h3>Viability &amp; Integrity QC</h3>
+        <p>7-AAD / Annexin V dual staining with ≥ 70% viable nucleated cell threshold. Membrane integrity assessment per SOP-CPB-012.</p>
+      </div>
+      <div class="service-card">
+        <h3>Controlled-Rate Re-Cryopreservation</h3>
+        <p>Programmable controlled-rate freezing (Planer Kryo 560-16, −1 °C/min to −90 °C) with 10% DMSO in autologous plasma, followed by vapour-phase LN<sub>2</sub> storage at −196 °C.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- QUALITY & CERTIFICATIONS -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<section id="quality">
+  <div class="section-inner">
+    <div class="section-label" style="color:rgba(255,255,255,0.6);">Quality &amp; Compliance</div>
+    <h2>Certifications &amp; Standards</h2>
+    <p class="section-desc">
+      CellPreserve Biosciences maintains a quality management system aligned with international standards for medical devices and cellular therapy products.
+    </p>
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">&#9879;</div>
+        <h3>cGMP-Compliant</h3>
+        <p>Current Good Manufacturing Practice for cellular therapy products, including environmental monitoring and aseptic processing controls.</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">&#9733;</div>
+        <h3>ISO 13485:2016</h3>
+        <p>Quality management system certified for medical devices and related services, including cryopreservation processing.</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">&#9881;</div>
+        <h3>AABB Guidelines</h3>
+        <p>Processing protocols aligned with AABB Standards for Cellular Therapy Services, including potency and sterility release criteria.</p>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">&#128200;</div>
+        <h3>SSM Registered</h3>
+        <p>Registered with the Companies Commission of Malaysia (Suruhanjaya Syarikat Malaysia) under registration number 202301123456.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- TEAM -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<section id="team">
+  <div class="section-inner">
+    <div class="section-label">Laboratory Leadership</div>
+    <h2>Scientific &amp; Technical Team</h2>
+    <p class="section-desc">
+      Our processing and QC operations are led by experienced cryobiology and cellular therapy professionals.
+    </p>
+    <div class="team-card">
+      <div class="team-avatar" aria-hidden="true">RKN</div>
+      <div class="team-info">
+        <h3>Dr. Rajesh Kumar Nair</h3>
+        <div class="role">Laboratory Director</div>
+        <p>
+          Dr. Nair oversees all laboratory operations, quality management, and technical protocol development at CellPreserve Biosciences. With over 15 years of experience in haematopoietic stem cell processing and cryobiology, he previously held senior scientist roles at academic cell therapy facilities in Singapore and India. He holds a PhD in Cellular and Molecular Biology from the National University of Singapore and is a member of the International Society for Cell &amp; Gene Therapy (ISCT).
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- CONTACT -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<section id="contact" style="background:var(--off-white);">
+  <div class="section-inner">
+    <div class="section-label">Contact</div>
+    <h2>Get in Touch</h2>
+    <p class="section-desc">
+      For specimen submission, service inquiries, or technical questions, please reach our administration office.
+    </p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Administration Office</h3>
+        <dl>
+          <dt>Address</dt>
+          <dd>
+            Suite 14B, Menara Centennial<br>
+            Jalan Bulan, Off Jalan Bukit Bintang<br>
+            55100 Kuala Lumpur, Malaysia
+          </dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+60327180456">+60 3-2718 0456</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:admin@www.cellpreservebio.live">admin@www.cellpreservebio.live</a></dd>
+          <dt>SSM Reg.</dt>
+          <dd>202301123456</dd>
+        </dl>
+      </div>
+      <div class="contact-info">
+        <h3>Hours of Operation</h3>
+        <dl>
+          <dt>Monday–Friday</dt>
+          <dd>08:30 – 18:00 (MYT)</dd>
+          <dt>Saturday</dt>
+          <dd>09:00 – 13:00 (MYT)</dd>
+          <dt>Sunday &amp; Public Holidays</dt>
+          <dd>Closed (on-call for emergency retrievals)</dd>
+        </dl>
+        <p style="margin-top:1.5rem;color:var(--gray);font-size:0.9rem;">
+          Specimen receipt and accessioning: Monday–Friday 09:00–16:00.<br>
+          Courier pick-up available by prior arrangement.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!-- FOOTER -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <p><strong>CellPreserve Biosciences Ltd.</strong> &mdash; Regenerative Medicine &amp; Cryobiology Specialists</p>
+  <p style="margin-top:0.3rem;">Suite 14B, Menara Centennial, Jalan Bulan, 55100 Kuala Lumpur, Malaysia &nbsp;|&nbsp; Tel: +60 3-2718 0456 &nbsp;|&nbsp; SSM: 202301123456</p>
+  <p style="margin-top:0.3rem;">&copy; 2023–2026 CellPreserve Biosciences Ltd. All rights reserved. &nbsp;|&nbsp; cGMP-Compliant &nbsp;|&nbsp; ISO 13485:2016</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+
+Sitemap: https://www.www.cellpreservebio.live/sitemap.xml
+
+# Crawl-delay for polite bots
+Crawl-delay: 10
